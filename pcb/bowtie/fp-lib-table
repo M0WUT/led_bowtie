@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "bowtie")(type "KiCad")(uri "${KIPRJMOD}/bowtie.pretty")(options "")(descr ""))
+)

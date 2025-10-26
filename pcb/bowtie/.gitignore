@@ -1,0 +1,5 @@
+*.log
+*backup*
+*autosave*
+onenote_bowtie
+*.bak

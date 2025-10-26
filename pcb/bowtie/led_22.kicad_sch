@@ -1,0 +1,5445 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "825184f8-d237-4a83-bdfa-14a5b1cfd994")
+	(paper "A4")
+	(lib_symbols
+		(symbol "LED_WUT:Foshan_FC-B1010RGBT-HG"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LD"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Foshan NationStar Optoelectronics"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "FC-B1010RGBT-HG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Foshan_FC-B1010RGBT-HG_0_0"
+				(text "R"
+					(at -1.905 3.81 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "G"
+					(at -1.905 -1.27 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(text "B"
+					(at -1.905 -6.35 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "Foshan_FC-B1010RGBT-HG_0_1"
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy 1.27 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.54 -8.89)
+					(end 2.54 8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.35) (xy -1.27 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -3.81) (xy -1.27 -6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 6.35) (xy 0.508 7.874) (xy -0.254 7.874) (xy 0.508 7.874) (xy 0.508 7.112)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 1.27) (xy 0.508 2.794) (xy -0.254 2.794) (xy 0.508 2.794) (xy 0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.016 -3.81) (xy 0.508 -2.286) (xy -0.254 -2.286) (xy 0.508 -2.286) (xy 0.508 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 6.35) (xy 1.524 7.874) (xy 0.762 7.874) (xy 1.524 7.874) (xy 1.524 7.112)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 1.524 2.794) (xy 0.762 2.794) (xy 1.524 2.794) (xy 1.524 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 1.524 -2.286) (xy 0.762 -2.286) (xy 1.524 -2.286) (xy 1.524 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 6.35) (xy 1.27 3.81) (xy -1.27 5.08) (xy 1.27 6.35)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 1.27 6.35)
+					(end 1.27 6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.81) (xy 1.27 -6.35) (xy -1.27 -5.08) (xy 1.27 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 2.032 -5.08) (xy 2.032 5.08) (xy 1.27 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Foshan_FC-B1010RGBT-HG_1_1"
+				(pin input line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(name "R"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -5.08 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 165.1 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0280406e-b55d-4f7d-a5c5-fe9e2334b21a")
+	)
+	(junction
+		(at 58.42 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04691c61-9f4d-4249-819c-857af2f3a2eb")
+	)
+	(junction
+		(at 109.22 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0b75bbdf-7d75-4614-be97-8e2ccf393a94")
+	)
+	(junction
+		(at 210.82 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11e6481a-1826-4b56-9722-47a78b47d2f6")
+	)
+	(junction
+		(at 160.02 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "178b6b3e-bf74-4942-b4b3-9900c4db362f")
+	)
+	(junction
+		(at 63.5 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1b72f0af-00bd-41d7-88b4-faca27d88127")
+	)
+	(junction
+		(at 165.1 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c83fa17-5f51-4cf0-b29a-6005e5e62be5")
+	)
+	(junction
+		(at 165.1 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e445ab6-8d9d-4d52-afcc-c32f88c61e83")
+	)
+	(junction
+		(at 195.58 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "233df1e2-7804-420b-9e3b-586d8f7440fb")
+	)
+	(junction
+		(at 134.62 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "25c6ad07-56fe-4aca-b2d6-047f3f95b595")
+	)
+	(junction
+		(at 83.82 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c8c6bb1-4987-4b74-abbc-4e1a46fb31e1")
+	)
+	(junction
+		(at 185.42 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "325964bf-46e1-49de-b75c-320a4b1ebc6d")
+	)
+	(junction
+		(at 190.5 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34abf318-0bfb-47d7-9b32-94586f3d4983")
+	)
+	(junction
+		(at 144.78 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3546ad77-eb4e-42d1-9a5b-b42a63cb94b5")
+	)
+	(junction
+		(at 170.18 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "39539fbb-04ac-46dc-9b2b-e57a720ad54e")
+	)
+	(junction
+		(at 134.62 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3b131db1-3117-4515-bb59-472601895d87")
+	)
+	(junction
+		(at 215.9 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c947f85-f36b-49aa-9c0d-d8fb8c202bcc")
+	)
+	(junction
+		(at 119.38 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4af66fc2-cea4-447b-b474-a885d9aad97f")
+	)
+	(junction
+		(at 58.42 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bed8bf3-2989-4e49-8c22-d1e629183cc6")
+	)
+	(junction
+		(at 88.9 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4eebf4bb-55b0-4464-9275-1e544d64c0eb")
+	)
+	(junction
+		(at 93.98 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4fc09e87-98f6-4bc5-9f6b-79ae25eed2d7")
+	)
+	(junction
+		(at 68.58 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f26053e-9a6e-4c75-ab47-6ff06505535b")
+	)
+	(junction
+		(at 114.3 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6138e17c-caba-4108-b2a8-abb4f0ad9392")
+	)
+	(junction
+		(at 190.5 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6514323d-3c56-4c49-b8a8-feda615426a3")
+	)
+	(junction
+		(at 160.02 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "659a3fd5-e88b-4049-acc7-0e4067983b12")
+	)
+	(junction
+		(at 185.42 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66ce080c-84a0-436a-ba54-c1c15565a40f")
+	)
+	(junction
+		(at 88.9 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "678b4d8c-4ce7-4867-8074-d6087c270989")
+	)
+	(junction
+		(at 144.78 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b3afc45-e1e2-4b21-ae01-9ba9416cf945")
+	)
+	(junction
+		(at 134.62 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6dda49a0-5507-4cb7-9fd9-01f34d454e3e")
+	)
+	(junction
+		(at 220.98 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "707ad6f0-8e49-4ddc-a544-46070e2ae6b5")
+	)
+	(junction
+		(at 68.58 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77dfc75c-e7ac-4b21-b381-075af3abf309")
+	)
+	(junction
+		(at 144.78 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8612fc46-0309-4bd7-81d5-8030aa357ef3")
+	)
+	(junction
+		(at 88.9 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "87b9ba75-b4e5-41b7-a893-1566868b4003")
+	)
+	(junction
+		(at 93.98 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8822e7a2-13b5-45be-93fb-8227a766bcb9")
+	)
+	(junction
+		(at 170.18 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9371ea17-1a1d-407f-a2a6-6ba1250f230c")
+	)
+	(junction
+		(at 139.7 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "93b4b5f3-7bb4-4dc0-8ee8-399e3e0178c4")
+	)
+	(junction
+		(at 83.82 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ab32f7a-658b-477d-8d2d-01c25d79cd11")
+	)
+	(junction
+		(at 109.22 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a63cc4eb-a907-4712-9746-196b3ec086b5")
+	)
+	(junction
+		(at 210.82 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac44d085-e0c9-46ce-87d3-5500cec947ff")
+	)
+	(junction
+		(at 220.98 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae2d5dff-6d26-4273-81e9-b083f1f5c519")
+	)
+	(junction
+		(at 83.82 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1f98304-de87-4ddb-b43d-a19c915f4c8d")
+	)
+	(junction
+		(at 93.98 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b530b24e-f338-42e4-a86a-2ee38ab81c47")
+	)
+	(junction
+		(at 160.02 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba2d64e5-aeb5-4a60-a8a5-241a44b273d4")
+	)
+	(junction
+		(at 195.58 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c075ac03-0854-4f95-9d0c-328ab9aa6a69")
+	)
+	(junction
+		(at 139.7 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c110b689-d72e-41e4-a2e8-54082f65e3fd")
+	)
+	(junction
+		(at 215.9 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6c6a0c4-d99e-4fbf-a817-b5534ae5aa1c")
+	)
+	(junction
+		(at 63.5 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c909bd98-f2b0-4cb7-83b5-54f88eedbfdb")
+	)
+	(junction
+		(at 119.38 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3d090f2-afe3-4e05-98fd-b58e1cfc7e14")
+	)
+	(junction
+		(at 195.58 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8438dc6-7183-4797-a9c7-3815766104f7")
+	)
+	(junction
+		(at 185.42 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d878b4ce-f05a-4c69-b1be-4ebbd2856a52")
+	)
+	(junction
+		(at 170.18 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7ed2ca9-6f69-408c-97a5-fd5520ea7072")
+	)
+	(junction
+		(at 119.38 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e8d5aabc-0bed-4b5d-bfbb-574bb65ffe7c")
+	)
+	(junction
+		(at 114.3 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e941fdb8-b1d7-4055-b4eb-5fa5567a1d95")
+	)
+	(junction
+		(at 190.5 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed3a8d9c-7b67-4b9b-aad3-b06a09ddc1f1")
+	)
+	(junction
+		(at 139.7 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ed68d694-1230-4918-83ea-f422ab75e66b")
+	)
+	(junction
+		(at 109.22 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee5432de-a93d-439f-a463-2fbd40d27949")
+	)
+	(junction
+		(at 114.3 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fad394a3-cfa3-4af9-8455-43e2fcd6c757")
+	)
+	(wire
+		(pts
+			(xy 134.62 44.45) (xy 160.02 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "011e0b4e-bb5c-46e7-9f03-3c6af0b69571")
+	)
+	(wire
+		(pts
+			(xy 165.1 100.33) (xy 165.1 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0127f746-2b38-4fb1-abbe-81f38a3abcb5")
+	)
+	(wire
+		(pts
+			(xy 215.9 46.99) (xy 215.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01ac755b-93a2-4e2a-9b14-3fc8ce8e8959")
+	)
+	(wire
+		(pts
+			(xy 109.22 44.45) (xy 109.22 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "021814f2-64e4-44db-b214-f85b8f8a0da1")
+	)
+	(wire
+		(pts
+			(xy 53.34 71.12) (xy 58.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03017f70-602b-4568-affe-fbdbb621e1fb")
+	)
+	(wire
+		(pts
+			(xy 195.58 49.53) (xy 195.58 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08119899-52ba-42f8-b995-40c515ffe12c")
+	)
+	(wire
+		(pts
+			(xy 111.76 29.21) (xy 114.3 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "092d2820-96f5-44c9-a922-01245af45b58")
+	)
+	(wire
+		(pts
+			(xy 88.9 55.88) (xy 88.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b483cf2-92d0-42ba-bda3-681823873f8f")
+	)
+	(wire
+		(pts
+			(xy 119.38 102.87) (xy 119.38 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d56f94f-f822-44ee-acf2-4a3f0f44fa22")
+	)
+	(wire
+		(pts
+			(xy 58.42 68.58) (xy 58.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f8716dd-b858-45db-8e8b-8415425483aa")
+	)
+	(wire
+		(pts
+			(xy 139.7 46.99) (xy 139.7 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10ab2c65-6fe3-48b4-9b9a-b0be31b07f35")
+	)
+	(wire
+		(pts
+			(xy 241.3 73.66) (xy 241.3 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16514df3-97ca-427f-878f-a3fd18e9b94f")
+	)
+	(wire
+		(pts
+			(xy 139.7 73.66) (xy 139.7 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d327b86-af28-4683-a9af-7e60dd432076")
+	)
+	(wire
+		(pts
+			(xy 139.7 29.21) (xy 139.7 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d747e4b-8b5b-45e7-a0fe-8b889e696a68")
+	)
+	(wire
+		(pts
+			(xy 241.3 46.99) (xy 241.3 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef09cb2-51bc-428d-b204-93864acd5c9d")
+	)
+	(wire
+		(pts
+			(xy 210.82 71.12) (xy 236.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f7cf672-4674-4b55-9365-865a69ea529e")
+	)
+	(wire
+		(pts
+			(xy 93.98 49.53) (xy 93.98 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "219ba2ae-f319-43ee-a66e-f048609ad97b")
+	)
+	(wire
+		(pts
+			(xy 215.9 73.66) (xy 215.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "233fdc0f-9614-47b4-b082-91dfd27654d7")
+	)
+	(wire
+		(pts
+			(xy 190.5 46.99) (xy 215.9 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23fe7a36-7b49-4dc7-b21a-5173be71644b")
+	)
+	(wire
+		(pts
+			(xy 213.36 82.55) (xy 215.9 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241ee976-42e7-4464-bc58-3dde9b25d1c1")
+	)
+	(wire
+		(pts
+			(xy 190.5 100.33) (xy 215.9 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25755be3-5bff-4481-a80f-3096b430a2ae")
+	)
+	(wire
+		(pts
+			(xy 215.9 73.66) (xy 241.3 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26c7cdb5-8ea5-48f2-8acb-98039a51b287")
+	)
+	(wire
+		(pts
+			(xy 88.9 46.99) (xy 88.9 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26d654f7-367c-4c76-b85b-e23ed41b5af9")
+	)
+	(wire
+		(pts
+			(xy 137.16 55.88) (xy 139.7 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2726dc44-cae5-46df-8e80-89cbfa1026b4")
+	)
+	(wire
+		(pts
+			(xy 63.5 82.55) (xy 63.5 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "292e904d-ba72-4d82-aa8d-bcd1869e69d5")
+	)
+	(wire
+		(pts
+			(xy 144.78 49.53) (xy 170.18 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bd841be-f49e-4e1c-984a-050e072dc87e")
+	)
+	(wire
+		(pts
+			(xy 246.38 76.2) (xy 246.38 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2be4e828-b93c-4cdc-a938-4863cac174d8")
+	)
+	(wire
+		(pts
+			(xy 241.3 55.88) (xy 241.3 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dfd917e-533f-4252-be20-990a38a08307")
+	)
+	(wire
+		(pts
+			(xy 160.02 44.45) (xy 160.02 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f45ac74-0513-47fb-87dc-ffc10c2c45a3")
+	)
+	(wire
+		(pts
+			(xy 83.82 44.45) (xy 83.82 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302cf10f-6bfc-43df-89ec-42be036e5cc9")
+	)
+	(wire
+		(pts
+			(xy 119.38 102.87) (xy 144.78 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329892b2-50db-42f8-9fa6-f5870dd85533")
+	)
+	(wire
+		(pts
+			(xy 190.5 29.21) (xy 190.5 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34292905-def7-4326-a231-e8445dfd2f6f")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.2) (xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3447932f-0605-419b-8548-33a59d4cd0b1")
+	)
+	(wire
+		(pts
+			(xy 160.02 97.79) (xy 160.02 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34fe75e3-b55e-44e7-9eeb-a3b1247b06d8")
+	)
+	(wire
+		(pts
+			(xy 185.42 71.12) (xy 185.42 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "362afe9d-2f36-4ed4-8ca0-7161fc6204f5")
+	)
+	(wire
+		(pts
+			(xy 185.42 44.45) (xy 210.82 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37be56ed-3a92-4682-9232-38ddc1da2550")
+	)
+	(wire
+		(pts
+			(xy 246.38 49.53) (xy 246.38 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39770800-355f-48ba-94f0-9b2e40e3e80a")
+	)
+	(wire
+		(pts
+			(xy 195.58 76.2) (xy 195.58 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b691565-2470-4e70-8bfd-cb912465fce8")
+	)
+	(wire
+		(pts
+			(xy 119.38 76.2) (xy 119.38 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b6a4b5a-6077-43c9-b090-051f9f13a469")
+	)
+	(wire
+		(pts
+			(xy 210.82 44.45) (xy 210.82 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ec93083-e0db-47ad-bbb2-b519e70da247")
+	)
+	(wire
+		(pts
+			(xy 139.7 55.88) (xy 139.7 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3face639-5f4a-45ff-9578-886fb4c2a3b3")
+	)
+	(wire
+		(pts
+			(xy 111.76 55.88) (xy 114.3 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40bdc5ec-559d-451a-bf1c-1847b2392346")
+	)
+	(wire
+		(pts
+			(xy 68.58 102.87) (xy 93.98 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4146ae56-a748-4745-9451-5548dac18ec5")
+	)
+	(wire
+		(pts
+			(xy 170.18 49.53) (xy 170.18 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4182be49-6f25-4aef-aafe-66fcc6166fc1")
+	)
+	(wire
+		(pts
+			(xy 187.96 29.21) (xy 190.5 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41a31c07-f731-4a94-a80b-d2e6aa68effa")
+	)
+	(wire
+		(pts
+			(xy 109.22 71.12) (xy 134.62 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d37b80-16be-4ce5-81f3-aaf7b410389d")
+	)
+	(wire
+		(pts
+			(xy 114.3 46.99) (xy 114.3 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ca7c00-4484-49ac-942f-71788b7f5cf0")
+	)
+	(wire
+		(pts
+			(xy 236.22 71.12) (xy 236.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45949065-c47e-44b1-a09e-12fee1b87867")
+	)
+	(wire
+		(pts
+			(xy 144.78 102.87) (xy 170.18 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45c668cb-edfa-4309-bf89-7aa739a03a33")
+	)
+	(wire
+		(pts
+			(xy 109.22 44.45) (xy 134.62 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "478f849d-11ab-4521-a9a5-a148e4f54ee9")
+	)
+	(wire
+		(pts
+			(xy 111.76 82.55) (xy 114.3 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49470022-f998-4e7c-989f-2e74c7ff88f1")
+	)
+	(wire
+		(pts
+			(xy 93.98 49.53) (xy 119.38 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b8903c3-cdae-433c-8f2b-fdcfe3b262ee")
+	)
+	(wire
+		(pts
+			(xy 220.98 76.2) (xy 246.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c3a7428-f5a9-471c-b17c-efe4cc4e3b7c")
+	)
+	(wire
+		(pts
+			(xy 160.02 71.12) (xy 160.02 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cd86261-f6e2-4561-af49-77ace3655ec3")
+	)
+	(wire
+		(pts
+			(xy 187.96 82.55) (xy 190.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50ef3d4f-5334-4732-9142-5999af052383")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 114.3 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "512b11fd-1341-460c-b427-12027c567688")
+	)
+	(wire
+		(pts
+			(xy 134.62 44.45) (xy 134.62 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51b024bf-5d79-43ad-9fa8-b8920a1321c4")
+	)
+	(wire
+		(pts
+			(xy 195.58 49.53) (xy 220.98 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "524895e9-5913-4311-904d-8101e6b691cf")
+	)
+	(wire
+		(pts
+			(xy 190.5 55.88) (xy 190.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "525257f9-007c-43e2-94ce-b41930f953aa")
+	)
+	(wire
+		(pts
+			(xy 109.22 71.12) (xy 109.22 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53ccf1e2-4224-4865-8be1-39fdebccd370")
+	)
+	(wire
+		(pts
+			(xy 210.82 97.79) (xy 210.82 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "546b667c-5850-4894-85a0-f27f2b6d8f8d")
+	)
+	(wire
+		(pts
+			(xy 83.82 71.12) (xy 109.22 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5569e5dc-4e67-4ad6-945b-faa696fd8d4d")
+	)
+	(wire
+		(pts
+			(xy 190.5 82.55) (xy 190.5 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "580d6dc6-2fab-4e92-98be-96967bf6d101")
+	)
+	(wire
+		(pts
+			(xy 170.18 49.53) (xy 195.58 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "622d9ddc-6737-4607-9df2-ce5d1a2de481")
+	)
+	(wire
+		(pts
+			(xy 58.42 71.12) (xy 83.82 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644a31b2-46d3-4aac-ae5a-76e3f5a13b4f")
+	)
+	(wire
+		(pts
+			(xy 68.58 68.58) (xy 68.58 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6655c952-cf8d-4b17-9577-59cae2e50523")
+	)
+	(wire
+		(pts
+			(xy 83.82 97.79) (xy 83.82 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bcf9a00-ecd1-4411-b16c-2c932095e5f8")
+	)
+	(wire
+		(pts
+			(xy 53.34 100.33) (xy 63.5 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e72a587-e316-4fe3-9246-516962fbd63f")
+	)
+	(wire
+		(pts
+			(xy 53.34 46.99) (xy 88.9 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "733d8f8b-570c-45f7-ad33-8dfb6ced8140")
+	)
+	(wire
+		(pts
+			(xy 53.34 73.66) (xy 63.5 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754d0fe8-dda1-4f15-afcd-cddeaa2fccad")
+	)
+	(wire
+		(pts
+			(xy 83.82 97.79) (xy 109.22 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75c8f5dd-c2a6-4e46-a19e-f3e143786ef3")
+	)
+	(wire
+		(pts
+			(xy 63.5 68.58) (xy 63.5 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75f3a31b-8f72-475e-af31-3e4b564a9992")
+	)
+	(wire
+		(pts
+			(xy 114.3 82.55) (xy 114.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77b78039-5b5e-474b-9c5f-3e67e065eaae")
+	)
+	(wire
+		(pts
+			(xy 220.98 49.53) (xy 220.98 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "795733fe-dc85-414a-bb3c-701bbe4c6817")
+	)
+	(wire
+		(pts
+			(xy 165.1 73.66) (xy 165.1 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2530de-4719-4bd8-897f-8741feed4069")
+	)
+	(wire
+		(pts
+			(xy 170.18 102.87) (xy 195.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a5edb50-079a-4dfa-be48-8d3c6c95bb1a")
+	)
+	(wire
+		(pts
+			(xy 190.5 46.99) (xy 190.5 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c9b7bdb-c5c4-43e1-b7cd-74cf5b1e0290")
+	)
+	(wire
+		(pts
+			(xy 137.16 29.21) (xy 139.7 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e49b302-2e33-4c8a-8a57-51718fad913e")
+	)
+	(wire
+		(pts
+			(xy 162.56 82.55) (xy 165.1 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed9eabc-3e51-4efb-8d2e-aed82df0b22b")
+	)
+	(wire
+		(pts
+			(xy 53.34 97.79) (xy 58.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fb1ea69-7cd6-4b2d-a9f5-5edb0d1235fa")
+	)
+	(wire
+		(pts
+			(xy 213.36 29.21) (xy 215.9 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "802d8347-74d3-4f18-9aec-590a36b2c608")
+	)
+	(wire
+		(pts
+			(xy 170.18 102.87) (xy 170.18 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "857e2a39-7c8a-4c8b-881a-6bab0e0cef63")
+	)
+	(wire
+		(pts
+			(xy 137.16 82.55) (xy 139.7 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "859da600-81a3-4cf0-a442-a2a00123f650")
+	)
+	(wire
+		(pts
+			(xy 63.5 95.25) (xy 63.5 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "863c4104-7ec2-4c39-bae0-2d29ffce1c5c")
+	)
+	(wire
+		(pts
+			(xy 134.62 97.79) (xy 160.02 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "884d58f9-3626-404e-9919-d9fc13e1ff7b")
+	)
+	(wire
+		(pts
+			(xy 139.7 100.33) (xy 165.1 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bcd8742-6622-4b88-9170-3a0b007e20d3")
+	)
+	(wire
+		(pts
+			(xy 195.58 102.87) (xy 220.98 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8be8a3a6-58d8-4a56-9fbd-f5725c62d517")
+	)
+	(wire
+		(pts
+			(xy 93.98 76.2) (xy 119.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ea44352-514d-4db7-a882-473d491ec482")
+	)
+	(wire
+		(pts
+			(xy 165.1 73.66) (xy 190.5 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff0a208-51a1-4092-8614-c7b8c1b78ac7")
+	)
+	(wire
+		(pts
+			(xy 187.96 55.88) (xy 190.5 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "904c9b70-8025-4bbf-9177-a16db8f59735")
+	)
+	(wire
+		(pts
+			(xy 83.82 44.45) (xy 109.22 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90b8887c-2c3e-437f-95a8-ccc29a76be3d")
+	)
+	(wire
+		(pts
+			(xy 185.42 71.12) (xy 210.82 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "933bfef5-3c21-4a65-9684-8b19bb22d3f1")
+	)
+	(wire
+		(pts
+			(xy 68.58 95.25) (xy 68.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956be3f6-b940-44ed-94cc-f48aa34044d7")
+	)
+	(wire
+		(pts
+			(xy 63.5 73.66) (xy 88.9 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9951d654-02b5-4832-b64a-4b4669fed6eb")
+	)
+	(wire
+		(pts
+			(xy 88.9 82.55) (xy 88.9 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d85ed4-e50c-49f7-91c6-6b4eb09d37a3")
+	)
+	(wire
+		(pts
+			(xy 190.5 73.66) (xy 215.9 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ac61e4e-89c2-4861-ac83-b686af8e74e2")
+	)
+	(wire
+		(pts
+			(xy 165.1 55.88) (xy 165.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d776b98-2363-43a1-bb45-ba0b9d64c617")
+	)
+	(wire
+		(pts
+			(xy 210.82 44.45) (xy 236.22 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d8d9ffd-442c-4cbe-9d22-4a20d8000e02")
+	)
+	(wire
+		(pts
+			(xy 215.9 46.99) (xy 241.3 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f8afdb4-5a2a-4bc9-aa09-6a708c7b1084")
+	)
+	(wire
+		(pts
+			(xy 190.5 73.66) (xy 190.5 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a245037a-b185-45bc-bc9b-337448e3486e")
+	)
+	(wire
+		(pts
+			(xy 160.02 71.12) (xy 185.42 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2ab5a38-88b0-4062-8fe8-28bedc50fd38")
+	)
+	(wire
+		(pts
+			(xy 162.56 55.88) (xy 165.1 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d3a260-74f4-4716-85e4-63623c9ac452")
+	)
+	(wire
+		(pts
+			(xy 119.38 49.53) (xy 144.78 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a47a9902-0e7c-4811-8e63-cad8b1c658a6")
+	)
+	(wire
+		(pts
+			(xy 241.3 29.21) (xy 241.3 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6a1c9d2-c33a-4c83-82ec-d46177294463")
+	)
+	(wire
+		(pts
+			(xy 109.22 97.79) (xy 109.22 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6d0c1d8-864e-4873-8aa3-5d230fadbb87")
+	)
+	(wire
+		(pts
+			(xy 134.62 71.12) (xy 160.02 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8809752-8125-4323-8a9a-bcfbc0479592")
+	)
+	(wire
+		(pts
+			(xy 58.42 97.79) (xy 83.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8f5f39e-23a3-48be-957a-b1731118a7b6")
+	)
+	(wire
+		(pts
+			(xy 139.7 82.55) (xy 139.7 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad2044f7-50c0-4f54-b9eb-c28406d989d9")
+	)
+	(wire
+		(pts
+			(xy 165.1 46.99) (xy 165.1 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adf15fc0-d811-474d-ae81-d1070b5d8072")
+	)
+	(wire
+		(pts
+			(xy 114.3 100.33) (xy 139.7 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b01158bf-366b-4aec-871b-0749af87592e")
+	)
+	(wire
+		(pts
+			(xy 144.78 49.53) (xy 144.78 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3819302-c894-452c-9255-abdc7eba2c1c")
+	)
+	(wire
+		(pts
+			(xy 190.5 100.33) (xy 190.5 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b602b540-1b96-45b8-86c8-830b59b3e401")
+	)
+	(wire
+		(pts
+			(xy 109.22 97.79) (xy 134.62 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8231795-bfd2-47e8-b672-ad799f1a27ec")
+	)
+	(wire
+		(pts
+			(xy 185.42 97.79) (xy 210.82 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b93f8bcd-4b82-4235-80a5-74deee4c7c4c")
+	)
+	(wire
+		(pts
+			(xy 88.9 73.66) (xy 88.9 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b99b7b45-a1ed-4a1e-a328-ac30f23b704a")
+	)
+	(wire
+		(pts
+			(xy 60.96 55.88) (xy 63.5 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6a8bae-db98-476a-8382-9c6de655d36a")
+	)
+	(wire
+		(pts
+			(xy 170.18 76.2) (xy 195.58 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba83b1d1-c66d-434f-8f9f-5a16e43b0ebb")
+	)
+	(wire
+		(pts
+			(xy 119.38 49.53) (xy 119.38 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd830144-2ffa-4ca6-9137-952a60252b9e")
+	)
+	(wire
+		(pts
+			(xy 165.1 100.33) (xy 190.5 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8b5f27-2038-40a2-b0a3-36a0c41a1859")
+	)
+	(wire
+		(pts
+			(xy 68.58 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be939a9d-fd31-4bf0-a575-cad391c9aabf")
+	)
+	(wire
+		(pts
+			(xy 86.36 55.88) (xy 88.9 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c03e6aed-d78c-4fd2-8f05-737bbeec0b51")
+	)
+	(wire
+		(pts
+			(xy 60.96 82.55) (xy 63.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0e49823-3335-4aa7-8e41-531ed9942176")
+	)
+	(wire
+		(pts
+			(xy 63.5 100.33) (xy 88.9 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1758159-a06e-4785-a6da-4e380703ccae")
+	)
+	(wire
+		(pts
+			(xy 220.98 102.87) (xy 220.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1f1ebe1-045b-45a8-a381-89d9292d1617")
+	)
+	(wire
+		(pts
+			(xy 215.9 55.88) (xy 215.9 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c39af399-212a-4dca-94fb-37c512611f7f")
+	)
+	(wire
+		(pts
+			(xy 139.7 46.99) (xy 165.1 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c39f8c72-f69e-4ad9-8ed2-fc83b935eb09")
+	)
+	(wire
+		(pts
+			(xy 58.42 95.25) (xy 58.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5499c5b-e1cc-4ce2-a63f-855c30bf0caf")
+	)
+	(wire
+		(pts
+			(xy 93.98 102.87) (xy 119.38 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c59a2782-1369-4622-900f-4fdbf326d303")
+	)
+	(wire
+		(pts
+			(xy 63.5 55.88) (xy 63.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c90d70cb-4d06-4e3b-88e2-306151832bb6")
+	)
+	(wire
+		(pts
+			(xy 220.98 76.2) (xy 220.98 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb5d58dd-dc27-4760-951b-26b6795817dc")
+	)
+	(wire
+		(pts
+			(xy 238.76 29.21) (xy 241.3 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb9fb452-53b2-4fd7-81d2-e17dfafb6af8")
+	)
+	(wire
+		(pts
+			(xy 160.02 44.45) (xy 185.42 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd2d08a7-1138-4fee-8043-51decf3fbf26")
+	)
+	(wire
+		(pts
+			(xy 215.9 100.33) (xy 215.9 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce3ef89c-9e44-4a07-a273-7aa389075b3b")
+	)
+	(wire
+		(pts
+			(xy 53.34 76.2) (xy 68.58 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfb08dd8-bb9a-4d48-bedd-f68b16e955a5")
+	)
+	(wire
+		(pts
+			(xy 220.98 49.53) (xy 246.38 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d08ffc51-d347-4383-ac5b-4b3f56e17507")
+	)
+	(wire
+		(pts
+			(xy 83.82 71.12) (xy 83.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1fafcc6-063b-4f11-908c-c2a1f441f862")
+	)
+	(wire
+		(pts
+			(xy 114.3 46.99) (xy 139.7 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2790c47-b336-4523-b995-f197100f7a52")
+	)
+	(wire
+		(pts
+			(xy 114.3 73.66) (xy 139.7 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d281cbf8-a894-4991-8f88-89fb441e2a46")
+	)
+	(wire
+		(pts
+			(xy 88.9 73.66) (xy 114.3 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33eab41-199a-4b12-b2ef-ac1e299e7ede")
+	)
+	(wire
+		(pts
+			(xy 210.82 71.12) (xy 210.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4b4788e-8235-43c0-b825-492337893846")
+	)
+	(wire
+		(pts
+			(xy 195.58 102.87) (xy 195.58 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4edf4e0-09e9-451f-bded-be2ce83271e0")
+	)
+	(wire
+		(pts
+			(xy 139.7 100.33) (xy 139.7 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d3163c-ee65-4371-9174-7cf5cfa6762b")
+	)
+	(wire
+		(pts
+			(xy 134.62 97.79) (xy 134.62 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d819f7bf-e3ca-4d8e-9d52-080d5f40a76f")
+	)
+	(wire
+		(pts
+			(xy 162.56 29.21) (xy 165.1 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9e9d551-21e7-4315-b589-f9ae9a28c3db")
+	)
+	(wire
+		(pts
+			(xy 144.78 76.2) (xy 144.78 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddaab3c7-c8b6-41cc-857a-8bad19b07ced")
+	)
+	(wire
+		(pts
+			(xy 195.58 76.2) (xy 220.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddd2136d-5f2f-4d51-8621-1b9f8f59f624")
+	)
+	(wire
+		(pts
+			(xy 86.36 29.21) (xy 88.9 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddeb25a1-97fd-42b2-96ca-e60da24d7fe5")
+	)
+	(wire
+		(pts
+			(xy 93.98 76.2) (xy 93.98 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de803065-8a37-4678-a1de-940666a8b669")
+	)
+	(wire
+		(pts
+			(xy 119.38 76.2) (xy 144.78 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deed8345-9b83-4dec-8514-c0357b890b3c")
+	)
+	(wire
+		(pts
+			(xy 114.3 55.88) (xy 114.3 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0f57dc3-fbc1-446e-bfb0-e9e381cdd05f")
+	)
+	(wire
+		(pts
+			(xy 185.42 44.45) (xy 185.42 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3859d3f-d8b5-4091-957c-bdd4f4c1f608")
+	)
+	(wire
+		(pts
+			(xy 213.36 55.88) (xy 215.9 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f0920b-99c6-41fe-a7a8-47b9bac81317")
+	)
+	(wire
+		(pts
+			(xy 114.3 29.21) (xy 114.3 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5801846-73da-482e-9f3d-49ddade49a73")
+	)
+	(wire
+		(pts
+			(xy 53.34 49.53) (xy 93.98 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e65a1cc9-38e6-4e42-b4f6-1a4a6a3d7be7")
+	)
+	(wire
+		(pts
+			(xy 88.9 100.33) (xy 88.9 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e753b1eb-fccf-4498-a564-c4c28510d9d5")
+	)
+	(wire
+		(pts
+			(xy 144.78 76.2) (xy 170.18 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8d81ce7-2d3a-4fdb-9bad-f99ffab4c5d4")
+	)
+	(wire
+		(pts
+			(xy 114.3 100.33) (xy 114.3 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8fbfe2a-80f0-45b6-ae55-f14a62443b36")
+	)
+	(wire
+		(pts
+			(xy 53.34 44.45) (xy 83.82 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac587cd-0d15-429e-bc07-89b866e8451c")
+	)
+	(wire
+		(pts
+			(xy 165.1 29.21) (xy 165.1 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec289886-eaef-43cf-b52e-393be7d4da56")
+	)
+	(wire
+		(pts
+			(xy 86.36 82.55) (xy 88.9 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f069fd37-1511-4c4b-905d-1842733c0e8b")
+	)
+	(wire
+		(pts
+			(xy 134.62 71.12) (xy 134.62 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f17786ae-aa3a-4e44-ad77-49a70bad66b1")
+	)
+	(wire
+		(pts
+			(xy 88.9 29.21) (xy 88.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1a43dcf-73e0-4886-917c-b5b8e806e42f")
+	)
+	(wire
+		(pts
+			(xy 139.7 73.66) (xy 165.1 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e4e249-b2cd-4366-8c6f-311a5b4ea0c1")
+	)
+	(wire
+		(pts
+			(xy 144.78 102.87) (xy 144.78 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3e69ee6-2f62-4cdd-90cb-cdbf173ee879")
+	)
+	(wire
+		(pts
+			(xy 165.1 82.55) (xy 165.1 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f40f7306-774c-4a33-9fd6-8e4df304fb4d")
+	)
+	(wire
+		(pts
+			(xy 160.02 97.79) (xy 185.42 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f45cf716-4f7a-4f2d-aff9-b4de8cd521b6")
+	)
+	(wire
+		(pts
+			(xy 53.34 102.87) (xy 68.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f503ebe1-362f-4c32-a338-6bf614c04f50")
+	)
+	(wire
+		(pts
+			(xy 236.22 44.45) (xy 236.22 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5051750-58a2-44c0-9978-08194ee316c2")
+	)
+	(wire
+		(pts
+			(xy 88.9 46.99) (xy 114.3 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5171e45-ecec-44e5-b277-d19577043934")
+	)
+	(wire
+		(pts
+			(xy 185.42 97.79) (xy 185.42 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f65498ab-7cad-47e6-8fa1-dc78655686b5")
+	)
+	(wire
+		(pts
+			(xy 215.9 82.55) (xy 215.9 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f85cec0b-5e92-4fe1-b9db-2a7bd3236c47")
+	)
+	(wire
+		(pts
+			(xy 165.1 46.99) (xy 190.5 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac05c62-0f97-49c0-89eb-45e29f47ead4")
+	)
+	(wire
+		(pts
+			(xy 238.76 55.88) (xy 241.3 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fac8aa6a-d7d3-45a9-b9b3-d55e6e79a31e")
+	)
+	(wire
+		(pts
+			(xy 93.98 102.87) (xy 93.98 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbf858b6-0fa9-4664-8b68-d09de6ce4cee")
+	)
+	(wire
+		(pts
+			(xy 88.9 100.33) (xy 114.3 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fec7cc52-54ee-4c45-b008-a47745604d41")
+	)
+	(wire
+		(pts
+			(xy 215.9 29.21) (xy 215.9 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff6b958a-13e6-46db-8304-81d38c64db40")
+	)
+	(global_label "ROW9"
+		(shape input)
+		(at 86.36 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1349fc84-56f6-40e9-aa97-8a37daaa344f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.1134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW22"
+		(shape input)
+		(at 213.36 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "32a15eab-75ea-438f-aaed-d87285d64fe8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.1134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW3"
+		(shape input)
+		(at 137.16 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "37a8bc01-63f9-41d5-92ed-5b992f9f570b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.9134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW14"
+		(shape input)
+		(at 213.36 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3a2bc1a1-9069-4df1-a3aa-48ccf720e74e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.1134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW4"
+		(shape input)
+		(at 162.56 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3f0fd000-ac60-4d3d-acb1-4d5eb533237c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.3134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW12"
+		(shape input)
+		(at 162.56 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "404fb04a-79b8-4934-99eb-ad483ab4717e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.3134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW10"
+		(shape input)
+		(at 111.76 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "48d5f997-7faf-47ab-84c3-0ebbf9f843cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.5134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW16"
+		(shape input)
+		(at 60.96 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d7748a5-549a-4998-9fea-a3413d20439e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.5039 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW17"
+		(shape input)
+		(at 86.36 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "54cd766b-d902-430e-b9f6-e321c00ceb4d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.1134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW21"
+		(shape input)
+		(at 187.96 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5cffd94e-1dec-495d-b4ba-cf3b9193a17f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.7134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW1"
+		(shape input)
+		(at 86.36 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "621ddf36-eb3d-44bf-9059-f65e4ccd511f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.1134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW15"
+		(shape input)
+		(at 238.76 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9325a48e-bc3a-41dc-ab3d-b7c394a62da2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.5134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW7"
+		(shape input)
+		(at 238.76 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a2975e39-404d-44a4-9cc5-955699ad788b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 230.5134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW2"
+		(shape input)
+		(at 111.76 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a2f56fff-466b-411a-95af-1ee7906acf82")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.5134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW13"
+		(shape input)
+		(at 187.96 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bb6e5808-7677-4992-b201-ec72107b0e80")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.7134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW11"
+		(shape input)
+		(at 137.16 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf47f7ef-1010-4e95-b836-d8be8678c973")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.9134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW20"
+		(shape input)
+		(at 162.56 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c7678409-7e36-4c4e-869a-8c52fdbfbb4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.3134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW19"
+		(shape input)
+		(at 137.16 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d040e3aa-f2c4-48d4-9deb-8286ec77a643")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.9134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW8"
+		(shape input)
+		(at 60.96 55.88 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d871a149-8699-4e40-a820-d812fef6b555")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.7134 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW5"
+		(shape input)
+		(at 187.96 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e09770da-e419-48d3-95ff-80931145a473")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 179.7134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW18"
+		(shape input)
+		(at 111.76 82.55 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e45d22a7-1545-400c-b41b-6a4b476382df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 103.5134 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "ROW6"
+		(shape input)
+		(at 213.36 29.21 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f26f5cbe-68c5-4627-bf88-def756e47d54")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 205.1134 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "RED2"
+		(shape input)
+		(at 53.34 97.79 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "155347b6-262b-447c-8369-627a41fc2550")
+	)
+	(hierarchical_label "GREEN2"
+		(shape input)
+		(at 53.34 100.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "23222819-eb53-40e1-a8cb-e75dfc3e955b")
+	)
+	(hierarchical_label "BLUE2"
+		(shape input)
+		(at 53.34 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "41c1d24b-5c63-4d6c-b48a-6d2a9a16f387")
+	)
+	(hierarchical_label "RED0"
+		(shape input)
+		(at 53.34 44.45 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74cf3d23-01b2-4407-8135-b8d0a17935ec")
+	)
+	(hierarchical_label "GREEN0"
+		(shape input)
+		(at 53.34 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8fbd6873-f942-4a4b-9a4d-cf1208bea5c7")
+	)
+	(hierarchical_label "GREEN1"
+		(shape input)
+		(at 53.34 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9326b79c-f1a8-4212-a41e-c8a419698ebf")
+	)
+	(hierarchical_label "RED1"
+		(shape input)
+		(at 53.34 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a29992ea-d6bd-4b32-ae4f-b6746e49753c")
+	)
+	(hierarchical_label "BLUE1"
+		(shape input)
+		(at 53.34 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad6ab3db-5b7a-4780-8904-3aacffac3255")
+	)
+	(hierarchical_label "BLUE0"
+		(shape input)
+		(at 53.34 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fb205e9f-f56b-4bf8-b4ee-5a0a4ffbc5bd")
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 241.3 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05c8be99-52db-4e0f-b3d9-d118d9c18704")
+		(property "Reference" "LD773"
+			(at 243.84 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 251.46 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 241.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 241.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 241.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 241.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c35d8292-cf2f-4bfb-9f97-dce4d775a7d9")
+		)
+		(pin "3"
+			(uuid "de64262a-507b-43c5-9833-54ff092e6dbd")
+		)
+		(pin "2"
+			(uuid "335f0d85-8c75-416c-9eb3-9f53217f8c53")
+		)
+		(pin "4"
+			(uuid "f03c9120-4e31-4877-bf63-df3e8d999473")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD817")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD773")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD795")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD751")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 114.3 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0e225e32-357a-44a6-80d7-4b0c98178f23")
+		(property "Reference" "LD776"
+			(at 116.84 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 124.46 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 114.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 114.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 114.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 114.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c414c4be-cfa6-4d81-ac31-537cc23fb0a9")
+		)
+		(pin "3"
+			(uuid "61a339da-862c-45d0-8d6e-a6a5febb471e")
+		)
+		(pin "2"
+			(uuid "07552c67-995d-4232-9191-545366a915ad")
+		)
+		(pin "4"
+			(uuid "c1496da2-469f-4644-922d-ca5122c10be7")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD820")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD776")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD798")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD754")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 63.5 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "159b482f-8ae0-44b6-928a-ac81822bf273")
+		(property "Reference" "LD782"
+			(at 66.04 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 73.66 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 63.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 63.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 63.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 63.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "50583104-db79-42e9-85f1-41183ec598a0")
+		)
+		(pin "3"
+			(uuid "43b5aeaa-f2c2-4440-92f4-02cdcd60f260")
+		)
+		(pin "2"
+			(uuid "2537e683-e21e-4a63-b9d2-f9432433c450")
+		)
+		(pin "4"
+			(uuid "761c72e5-1621-4c2c-b60c-20f4497b33d9")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD826")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD782")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD804")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD760")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 190.5 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2067a34c-eac0-4038-9a6d-e4a833b1c716")
+		(property "Reference" "LD779"
+			(at 193.04 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 200.66 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 190.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2135564-6d11-4e84-b46a-aecb5065ae99")
+		)
+		(pin "3"
+			(uuid "836757b4-53f2-4f52-adcb-e21276906831")
+		)
+		(pin "2"
+			(uuid "00443885-45c4-4bef-ac5d-61f9f9079eb0")
+		)
+		(pin "4"
+			(uuid "dad106de-2933-4034-abf2-adbf15c1f955")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD823")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD779")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD801")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD757")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 139.7 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3774b521-3441-4aef-ac3b-3464af092a6a")
+		(property "Reference" "LD777"
+			(at 142.24 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 149.86 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 139.7 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 139.7 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 139.7 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 139.7 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "367aa7ed-27fe-4a41-bee3-c015347d6c90")
+		)
+		(pin "3"
+			(uuid "2993de47-946e-4261-bfaa-e8806eb31399")
+		)
+		(pin "2"
+			(uuid "45973daf-2694-4426-ad72-e379ae6a94b3")
+		)
+		(pin "4"
+			(uuid "3edfdc7c-57e6-493a-8da1-f6aa8a047d05")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD821")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD777")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD799")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD755")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 215.9 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3bfde7c3-b6f7-40d8-a20e-078bb0635a15")
+		(property "Reference" "LD772"
+			(at 218.44 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 226.06 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 215.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 215.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 215.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 215.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b20320b1-a8d2-44fd-83f8-e3d75131cf8f")
+		)
+		(pin "3"
+			(uuid "731f4cd1-5a12-4fd4-a5bc-2b8ee9278e46")
+		)
+		(pin "2"
+			(uuid "22a7d5ca-2f12-49c8-abc5-cadd24e1f0b8")
+		)
+		(pin "4"
+			(uuid "6fe4f25b-18dd-4a4c-bf6a-04a7c0095e64")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD816")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD772")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD794")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD750")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 241.3 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7672f509-9d49-4752-add4-9f5aa859ea69")
+		(property "Reference" "LD781"
+			(at 243.84 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 251.46 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 241.3 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4d287db5-71ca-4053-a17d-11239949f668")
+		)
+		(pin "3"
+			(uuid "c5d5bc4a-a5a0-4b1b-9194-0cfc0a5659de")
+		)
+		(pin "2"
+			(uuid "97a3d2bb-6d5e-4278-8b17-b3aa6ca3e6b3")
+		)
+		(pin "4"
+			(uuid "72128fb3-cc0c-4fcb-8b0c-b96d59cda3a1")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD825")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD781")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD803")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD759")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 215.9 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7d7f5cb3-3679-4c6c-82ea-c3fb543a6a45")
+		(property "Reference" "LD780"
+			(at 218.44 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 226.06 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 215.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 215.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 215.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 215.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "66c8013c-996d-4380-9883-3dfae2044629")
+		)
+		(pin "3"
+			(uuid "3562c716-b36b-4e24-b0db-2faaa0546e17")
+		)
+		(pin "2"
+			(uuid "10019944-af2c-47d5-b12a-306323a09bff")
+		)
+		(pin "4"
+			(uuid "3461ab75-be99-4543-bc84-2d30ada860fa")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD824")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD780")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD802")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD758")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 165.1 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8d5b1487-62f8-48a3-8be8-303147ac43e0")
+		(property "Reference" "LD778"
+			(at 167.64 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 175.26 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 165.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 165.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 165.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 165.1 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5784b633-26b8-480e-9433-0a9e3c6b6341")
+		)
+		(pin "3"
+			(uuid "295b6514-1415-4641-965f-7141771322ff")
+		)
+		(pin "2"
+			(uuid "50234192-8e35-42da-9379-07fc10e4cb93")
+		)
+		(pin "4"
+			(uuid "d234b380-ef6c-4706-bea6-43d754c77459")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD822")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD778")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD800")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD756")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 88.9 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aa1cc627-fae4-471b-bdee-78d84effca98")
+		(property "Reference" "LD783"
+			(at 91.44 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 99.06 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 88.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 88.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 88.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 88.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9df53606-f85e-4520-8ee4-c3551e260d2d")
+		)
+		(pin "3"
+			(uuid "80e3ab8c-a682-4450-90c5-20cd97f0bda8")
+		)
+		(pin "2"
+			(uuid "f28031fd-5bc0-4933-89a3-eb7c3effea6c")
+		)
+		(pin "4"
+			(uuid "96efe7fa-97e1-438e-9aec-4710d1f8bd92")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD827")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD783")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD805")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD761")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 165.1 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b955bc86-f912-4c5d-a254-cf5ad9b8bc4c")
+		(property "Reference" "LD786"
+			(at 167.64 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 175.26 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 165.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 165.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 165.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 165.1 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3af64bad-cd2d-43c8-8ccb-c3da2d63f966")
+		)
+		(pin "3"
+			(uuid "1243faa8-a9f7-4c51-96e1-d11ed618e796")
+		)
+		(pin "2"
+			(uuid "146302a6-d070-4949-b427-1436f4ff0601")
+		)
+		(pin "4"
+			(uuid "35ed1133-de62-4a25-9707-eed2ccd469f2")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD830")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD786")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD808")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD764")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 215.9 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4531fc5-e99e-4c8f-8918-70847a13a125")
+		(property "Reference" "LD788"
+			(at 218.44 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 226.06 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 215.9 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "749a1bc3-ce9c-49c8-a081-5579ac54da18")
+		)
+		(pin "3"
+			(uuid "93b4fc96-271f-452a-b773-00c826c239e9")
+		)
+		(pin "2"
+			(uuid "410e74f7-149a-43a2-a7ef-93bb8f5ea401")
+		)
+		(pin "4"
+			(uuid "7ce65c0c-b972-4434-b7e5-186d51e61773")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD832")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD788")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD810")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD766")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 88.9 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8014152-340a-4b53-a03d-6695daa87126")
+		(property "Reference" "LD775"
+			(at 91.44 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 99.06 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 88.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 88.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 88.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 88.9 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "12d8e5e9-0ef8-4e0f-9356-78ec46f92796")
+		)
+		(pin "3"
+			(uuid "78864402-77df-484b-b8c5-ebef52f84b60")
+		)
+		(pin "2"
+			(uuid "ebcc70d3-8ddf-4262-b0c0-648b18821c16")
+		)
+		(pin "4"
+			(uuid "d20ff42e-5f4a-463e-a93c-33fcdb344671")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD819")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD775")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD797")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD753")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 88.9 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ca323322-8dc0-4eb6-baeb-beb4cc1173ed")
+		(property "Reference" "LD767"
+			(at 91.44 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 99.06 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 88.9 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d1df76f0-8bac-4017-8b42-fb52a90ca8a9")
+		)
+		(pin "3"
+			(uuid "839cd722-1fac-4a4f-9336-a5876801f9e1")
+		)
+		(pin "2"
+			(uuid "4e51234a-301f-4b6f-8c2b-9172b0389865")
+		)
+		(pin "4"
+			(uuid "902e659a-3a19-4421-b731-e3cf506ab29c")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD811")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD767")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD789")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD745")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 114.3 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dcdf1aad-7d10-47b9-b13b-964cb2ee2253")
+		(property "Reference" "LD768"
+			(at 116.84 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 124.46 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 114.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 114.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 114.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 114.3 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "554c572b-2735-449e-8e45-f565f1463210")
+		)
+		(pin "3"
+			(uuid "803d3874-0914-4e1d-9240-017c7e290a27")
+		)
+		(pin "2"
+			(uuid "74c5a9c8-e0ab-466a-98e7-8d1a2822420b")
+		)
+		(pin "4"
+			(uuid "d17dee34-f83c-46a8-a749-f92341c6d376")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD812")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD768")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD790")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD746")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 114.3 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df711f37-757d-4f9c-ad8f-fd9e7d9e8d53")
+		(property "Reference" "LD784"
+			(at 116.84 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 124.46 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 114.3 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 114.3 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 114.3 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 114.3 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e8f5f82-3b0c-4dd4-9250-f8beb8d2484b")
+		)
+		(pin "3"
+			(uuid "ac280d8b-e500-4100-af5c-2253d414ad8b")
+		)
+		(pin "2"
+			(uuid "54b546cf-99bc-426c-ba29-7077b99b9424")
+		)
+		(pin "4"
+			(uuid "635f050f-253d-4782-9d86-1ef82bea4c3d")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD828")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD784")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD806")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD762")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 190.5 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e40415f1-1198-4604-b0e4-6e70dd46efb9")
+		(property "Reference" "LD771"
+			(at 193.04 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 200.66 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 190.5 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 190.5 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 190.5 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 190.5 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c970a6d-8804-49fd-b9b9-6763399926ce")
+		)
+		(pin "3"
+			(uuid "20acc75c-6969-4562-a743-100521b29603")
+		)
+		(pin "2"
+			(uuid "a971a98a-a5a8-4f02-9928-ce2c44a2d07c")
+		)
+		(pin "4"
+			(uuid "23ce7db6-6644-4c97-9d02-1227f7ac7882")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD815")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD771")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD793")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD749")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 139.7 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea1d067f-d067-401c-b188-fd330f21bee8")
+		(property "Reference" "LD785"
+			(at 142.24 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 149.86 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 139.7 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 139.7 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 139.7 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 139.7 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a1a92cea-bb39-4c09-a49b-86cecec771c3")
+		)
+		(pin "3"
+			(uuid "7569433a-da3c-4716-b894-fcb545f2ac1d")
+		)
+		(pin "2"
+			(uuid "58b5112f-7088-4678-9249-a89585e1d2a0")
+		)
+		(pin "4"
+			(uuid "486c7bf8-9a6d-44a4-b0b7-30e69af76e02")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD829")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD785")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD807")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD763")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 190.5 90.17 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1af68f4-80a7-4af6-812f-de89ab9cbc22")
+		(property "Reference" "LD787"
+			(at 193.04 86.36 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 200.66 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 190.5 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2994762c-2562-41ae-8288-59d075869e78")
+		)
+		(pin "3"
+			(uuid "ad41787c-93c7-4af7-8ff5-33fa5adfb66e")
+		)
+		(pin "2"
+			(uuid "b6741b85-0b09-4098-ae60-cd31e18ef262")
+		)
+		(pin "4"
+			(uuid "a8ff16b5-ee6c-4663-9df9-10692838bbe4")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD831")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD787")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD809")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD765")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 165.1 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f5bf5a92-9e59-4232-a50c-a4ea354f1167")
+		(property "Reference" "LD770"
+			(at 167.64 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 175.26 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 165.1 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0e5e9242-1364-4153-a5ec-4ad39d7b7a19")
+		)
+		(pin "3"
+			(uuid "53dbdf9c-538f-48ff-8163-3d9a22b1824f")
+		)
+		(pin "2"
+			(uuid "212cf96d-712f-4c28-af54-44136f80943d")
+		)
+		(pin "4"
+			(uuid "0ef063b7-b3c0-4c41-b791-e40d6b231ee5")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD814")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD770")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD792")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD748")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 139.7 36.83 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa61ff15-71c1-4fcd-a484-fb0a1a376ab2")
+		(property "Reference" "LD769"
+			(at 142.24 33.02 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 149.86 35.56 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 139.7 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "516a7c43-a86e-4685-a517-de58351d0cd6")
+		)
+		(pin "3"
+			(uuid "929ef253-185d-46e9-a6c5-e442f1d45cc8")
+		)
+		(pin "2"
+			(uuid "2162641a-62cb-41f5-8817-a4273536ad67")
+		)
+		(pin "4"
+			(uuid "f742be1d-dd7a-4441-b894-49f06986f4bb")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD813")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD769")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD791")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD747")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED_WUT:Foshan_FC-B1010RGBT-HG")
+		(at 63.5 63.5 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fbd276e1-5d78-4ed2-8262-d1627ef4e50c")
+		(property "Reference" "LD774"
+			(at 66.04 59.69 90)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "~"
+			(at 73.66 62.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "LED_WUT:Foshan_BC1010RGBT-HG"
+			(at 63.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2009100902_Foshan-NationStar-Optoelectronics-FC-B1010RGBT-HG_C158099.pdf"
+			(at 63.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 63.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Foshan NationStar Optoelectronics"
+			(at 63.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "FC-B1010RGBT-HG"
+			(at 63.5 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "905bbadc-d49a-4d1f-849f-6bf03a338c42")
+		)
+		(pin "3"
+			(uuid "e2cbf204-ed88-4379-8e22-ac35b2fcc80f")
+		)
+		(pin "2"
+			(uuid "8cc30e59-344e-4179-b7cd-da2c67427268")
+		)
+		(pin "4"
+			(uuid "898756ca-48e5-427e-8c9a-0010822173b4")
+		)
+		(instances
+			(project "bowtie"
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/212b8dfb-7b34-453c-a9ed-3d33780808e7"
+					(reference "LD818")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/71ea0ff6-8c97-4785-b28a-6db6932787e9"
+					(reference "LD774")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/a70802fa-041c-429e-bd90-7b4ff5292002"
+					(reference "LD796")
+					(unit 1)
+				)
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/9eec3fb7-a111-4bd2-8257-947ea433ea18/bf038594-2587-427f-9135-286fdefcf8fb"
+					(reference "LD752")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

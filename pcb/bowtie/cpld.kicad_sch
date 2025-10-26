@@ -1,0 +1,2092 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "19ff5092-f4ee-4929-be59-67024c35f0cf")
+	(paper "A3")
+	(lib_symbols
+		(symbol "FPGA_Lattice:ICE40UP5K-SG48ITR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -8.89 -29.21 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ICE40UP5K-SG48ITR"
+				(at 0 -31.75 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+				(at 0 -34.29 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.latticesemi.com/Products/FPGAandCPLD/iCE40Ultra"
+				(at -10.16 25.4 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "iCE40 UltraPlus FPGA, 5280 LUTs, 1.2V, 48-pin QFN"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "FPGA programmable logic"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "QFN*1EP*7x7mm*P0.5mm*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "ICE40UP5K-SG48ITR_1_1"
+				(rectangle
+					(start -7.62 25.4)
+					(end 7.62 -27.94)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 15.24 0)
+					(length 2.54)
+					(name "IOT_36b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "IOT_37a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "IOT_38b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "IOT_39a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IOT_41a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IOT_42b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "IOT_43a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "IOT_44b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "IOT_45a_G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "IOT_46b_G0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -10.16 0)
+					(length 2.54)
+					(name "IOT_48b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "IOT_49a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -15.24 0)
+					(length 2.54)
+					(name "IOT_50b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -17.78 0)
+					(length 2.54)
+					(name "IOT_51a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 -20.32 0)
+					(length 2.54)
+					(name "RGB0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 -22.86 0)
+					(length 2.54)
+					(name "RGB1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at -10.16 -25.4 0)
+					(length 2.54)
+					(name "RGB2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 27.94 270)
+					(length 2.54)
+					(name "VCCIO_0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ICE40UP5K-SG48ITR_2_1"
+				(rectangle
+					(start -10.16 25.4)
+					(end 10.16 -25.4)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -12.7 17.78 0)
+					(length 2.54)
+					(name "~{CRESET}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 10.16 0)
+					(length 2.54)
+					(name "IOB_13b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 7.62 0)
+					(length 2.54)
+					(name "IOB_16a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 5.08 0)
+					(length 2.54)
+					(name "IOB_18a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 2.54 0)
+					(length 2.54)
+					(name "IOB_20a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 0 0)
+					(length 2.54)
+					(name "IOB_22a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -2.54 0)
+					(length 2.54)
+					(name "IOB_23b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -5.08 0)
+					(length 2.54)
+					(name "IOB_24a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -7.62 0)
+					(length 2.54)
+					(name "IOB_25b_G3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -10.16 0)
+					(length 2.54)
+					(name "IOB_29b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -12.7 0)
+					(length 2.54)
+					(name "IOB_31b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -15.24 0)
+					(length 2.54)
+					(name "IOB_32a_SPI_SO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -17.78 0)
+					(length 2.54)
+					(name "IOB_33b_SPI_SI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -20.32 0)
+					(length 2.54)
+					(name "IOB_34a_SPI_SCK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -12.7 -22.86 0)
+					(length 2.54)
+					(name "IOB_35b_SPI_SS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 27.94 270)
+					(length 2.54)
+					(name "SPI_VCCIO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 12.7 17.78 180)
+					(length 2.54)
+					(name "CDONE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ICE40UP5K-SG48ITR_3_1"
+				(rectangle
+					(start -7.62 15.24)
+					(end 7.62 -15.24)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IOB_0a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "IOB_2a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "IOB_3b_G6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "IOB_4a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "IOB_5b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "IOB_6a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -10.16 0)
+					(length 2.54)
+					(name "IOB_8a"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "IOB_9b"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 17.78 270)
+					(length 2.54)
+					(name "VCCIO_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "ICE40UP5K-SG48ITR_4_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -2.54 10.16 270)
+					(length 2.54)
+					(name "VPP_2V5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 10.16 270)
+					(length 2.54)
+					(hide yes)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 2.54 10.16 270)
+					(length 2.54)
+					(name "VCCPLL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Power_WUT:0V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(property "Reference" "#PWR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "0V"
+				(at 0 -2.54 0)
+				(do_not_autoplace)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0V_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "0V_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "0V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "(Section 4.2 of datasheet)\nVCC and VCCPL are 1.2V\nVPP_2V5 is 2.3V (Note 4) - 3.46V\nIt does have to be less than 3.00V for NVCM\nprogramming so will enforce that in case accidentially\nconfigured in wrong mode.\nVCCIOx is 1.20 - 3.46V"
+		(exclude_from_sim no)
+		(at 215.9 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "00ad2ebb-647e-45d4-98b8-177c773f086e")
+	)
+	(text "Power supply rails"
+		(exclude_from_sim no)
+		(at 215.9 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "65d27459-afd2-4140-9149-9857ae0b7a46")
+	)
+	(text "(Section 4.5 of datasheet)\n1) VCC and VCCPLL\n2) SPI_VCCIO1 any time after VCC and VCCPLL both > 0.5V\n3) VPP_2V5 any time after SPI_VCCIO1 > 0.5V (though in the EVK\nthey just feed VPP_2V5 for SPI_VCCIO1 through a Schottky diode)\nso can't be that important. Presumably actual requirement is \nVPP_2V5 <= SPI_VCCIO1 to prevent reverse bias\n\nVCCIO0 and VCCIO2 can be brought up any time after VCC\nand VCCPLL both > 0.5V"
+		(exclude_from_sim no)
+		(at 215.9 95.25 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
+			)
+			(justify left top)
+		)
+		(uuid "802d2a1f-bdeb-4485-b0a0-a23c4ee20056")
+	)
+	(text "Power supply sequencing"
+		(exclude_from_sim no)
+		(at 215.9 93.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f5de117d-6fc4-4c44-9c14-e2ed799e2b3b")
+	)
+	(wire
+		(pts
+			(xy 186.69 73.66) (xy 186.69 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c12b251d-4e04-45be-b9a1-9b9c1d758a72")
+	)
+	(symbol
+		(lib_id "FPGA_Lattice:ICE40UP5K-SG48ITR")
+		(at 107.95 64.77 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1463ef67-78bd-4eb8-a127-94da0d82605f")
+		(property "Reference" "U19"
+			(at 107.95 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ICE40UP5K-SG48ITR"
+			(at 107.95 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+			(at 107.95 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.latticesemi.com/Products/FPGAandCPLD/iCE40Ultra"
+			(at 97.79 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "iCE40 UltraPlus FPGA, 5280 LUTs, 1.2V, 48-pin QFN"
+			(at 107.95 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "06697373-27c3-4dcd-b8b3-4eda3e447dbe")
+		)
+		(pin "10"
+			(uuid "87307336-c41c-484b-9783-b2dae68f8dd8")
+		)
+		(pin "12"
+			(uuid "8b184add-6584-481d-ba96-7c7dc63afb22")
+		)
+		(pin "37"
+			(uuid "8d523bda-2012-4fad-bfef-9e24dfa4f1af")
+		)
+		(pin "35"
+			(uuid "cd603bed-ae61-43f2-bb0c-ba0c99a098e3")
+		)
+		(pin "41"
+			(uuid "0205b86e-9338-4bfc-9227-a10422a6da6d")
+		)
+		(pin "27"
+			(uuid "c030086e-8710-4586-bec0-b249820a2190")
+		)
+		(pin "31"
+			(uuid "dc80f322-1ab8-430f-9d88-ad11fd7bcd35")
+		)
+		(pin "34"
+			(uuid "669e43a1-9c67-4645-9c39-76152221d6ef")
+		)
+		(pin "23"
+			(uuid "b76abc2b-a4c3-4b44-bd2a-abd10fcd9caf")
+		)
+		(pin "36"
+			(uuid "2c04c43c-049f-4b71-a5fc-c23e6f6c7772")
+		)
+		(pin "25"
+			(uuid "e207bdf2-41dd-4fd4-9b28-c91aeaf3a7a4")
+		)
+		(pin "43"
+			(uuid "f1c90580-a796-4802-b2aa-5cbe6624fb2c")
+		)
+		(pin "28"
+			(uuid "a6e4207f-5900-4ddc-aa90-f8f538e589a2")
+		)
+		(pin "26"
+			(uuid "32b36955-2ff2-4e85-b160-aafc35919082")
+		)
+		(pin "39"
+			(uuid "2e78a2a2-736d-4908-b86b-fe8b81e88e38")
+		)
+		(pin "38"
+			(uuid "805bf5de-2a60-4993-bc28-4d89bf5a8146")
+		)
+		(pin "42"
+			(uuid "6e6dff34-d66f-41b4-a14a-45e6d1880670")
+		)
+		(pin "40"
+			(uuid "e2d4416d-50c2-43b8-9c24-fceb38b03a2c")
+		)
+		(pin "33"
+			(uuid "681532d2-fdc4-4e08-a327-84ac00ce6255")
+		)
+		(pin "8"
+			(uuid "40531951-fb3f-4fe3-83b0-bd6ca9f7413b")
+		)
+		(pin "32"
+			(uuid "97a5f9d3-61f6-4329-9d80-3c38563e49f2")
+		)
+		(pin "9"
+			(uuid "d9b1dd4f-824d-4fbe-974e-2fcd927f9b80")
+		)
+		(pin "11"
+			(uuid "28d69036-bcb0-453d-b6b8-f50a31200e34")
+		)
+		(pin "30"
+			(uuid "1e7499f5-19d0-4925-8d3f-2cc232446135")
+		)
+		(pin "47"
+			(uuid "2c17c9b8-56d5-4094-8c9f-35f5f1a94375")
+		)
+		(pin "29"
+			(uuid "3b78417c-668a-429f-a56d-effa57c569b8")
+		)
+		(pin "4"
+			(uuid "064f6a5f-377d-48ad-ac9b-f6cea465ec27")
+		)
+		(pin "18"
+			(uuid "01a8a6fd-fc3a-4d50-860a-2d22de034f15")
+		)
+		(pin "2"
+			(uuid "9da33244-e6a9-4ee0-85fa-02fdf09030f8")
+		)
+		(pin "22"
+			(uuid "8d9583ac-0de9-473b-aff1-41fc9e205887")
+		)
+		(pin "46"
+			(uuid "52cdc1f4-afd0-4774-a6ae-b90d91f4fbc7")
+		)
+		(pin "7"
+			(uuid "5a667f71-0257-4d3f-85ca-6a33516f2a17")
+		)
+		(pin "1"
+			(uuid "9b21fa0f-1b62-4558-9a44-c1bf541a44f2")
+		)
+		(pin "45"
+			(uuid "9f197d6e-0fe6-438d-b496-6b94597fa640")
+		)
+		(pin "16"
+			(uuid "bfba0192-b2a0-4a98-a215-15ccf4265f3f")
+		)
+		(pin "3"
+			(uuid "283d7c18-e37d-4dfe-896e-44e1458033b1")
+		)
+		(pin "17"
+			(uuid "9f121f07-e0b9-4358-ab6f-3cc417676de8")
+		)
+		(pin "20"
+			(uuid "6fa9eb41-86c1-4246-8f06-a54957c90c7a")
+		)
+		(pin "14"
+			(uuid "8b358b45-9e3d-4ddb-a22b-ea4f1ede6c13")
+		)
+		(pin "15"
+			(uuid "8f66861a-f249-4ed1-998f-7525fe7f3107")
+		)
+		(pin "44"
+			(uuid "1d64f203-f19a-4f7f-958f-7196c9021aa6")
+		)
+		(pin "48"
+			(uuid "404115f7-036b-4bb7-8077-75258be0f9f5")
+		)
+		(pin "21"
+			(uuid "80a9f5b6-abb4-4001-9f7d-4a09a496cb09")
+		)
+		(pin "13"
+			(uuid "2117cf9d-347f-4047-82d7-68958531ac73")
+		)
+		(pin "19"
+			(uuid "a6ae21b8-18c6-4664-b2db-3f4b286f9196")
+		)
+		(pin "24"
+			(uuid "73730c4e-c5b3-4165-8886-87fdb8604263")
+		)
+		(pin "5"
+			(uuid "d37823e8-c88d-42a3-b19a-8eb8a4cd35a1")
+		)
+		(pin "49"
+			(uuid "5a1b8e48-f8df-48c6-82d3-76e2ecb5670b")
+		)
+		(instances
+			(project ""
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/d37c9ee8-d2c0-48b1-88d6-ff5c56ddd37f"
+					(reference "U19")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FPGA_Lattice:ICE40UP5K-SG48ITR")
+		(at 186.69 63.5 0)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f1cb391-997a-48d8-aa3e-012fffcebe4f")
+		(property "Reference" "U19"
+			(at 193.04 62.2299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ICE40UP5K-SG48ITR"
+			(at 193.04 64.7699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+			(at 186.69 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.latticesemi.com/Products/FPGAandCPLD/iCE40Ultra"
+			(at 176.53 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "iCE40 UltraPlus FPGA, 5280 LUTs, 1.2V, 48-pin QFN"
+			(at 186.69 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "06697373-27c3-4dcd-b8b3-4eda3e447dbf")
+		)
+		(pin "10"
+			(uuid "87307336-c41c-484b-9783-b2dae68f8dd9")
+		)
+		(pin "12"
+			(uuid "8b184add-6584-481d-ba96-7c7dc63afb23")
+		)
+		(pin "37"
+			(uuid "8d523bda-2012-4fad-bfef-9e24dfa4f1b0")
+		)
+		(pin "35"
+			(uuid "cd603bed-ae61-43f2-bb0c-ba0c99a098e4")
+		)
+		(pin "41"
+			(uuid "0205b86e-9338-4bfc-9227-a10422a6da6e")
+		)
+		(pin "27"
+			(uuid "c030086e-8710-4586-bec0-b249820a2191")
+		)
+		(pin "31"
+			(uuid "dc80f322-1ab8-430f-9d88-ad11fd7bcd36")
+		)
+		(pin "34"
+			(uuid "669e43a1-9c67-4645-9c39-76152221d6f0")
+		)
+		(pin "23"
+			(uuid "b76abc2b-a4c3-4b44-bd2a-abd10fcd9cb0")
+		)
+		(pin "36"
+			(uuid "2c04c43c-049f-4b71-a5fc-c23e6f6c7773")
+		)
+		(pin "25"
+			(uuid "e207bdf2-41dd-4fd4-9b28-c91aeaf3a7a5")
+		)
+		(pin "43"
+			(uuid "f1c90580-a796-4802-b2aa-5cbe6624fb2d")
+		)
+		(pin "28"
+			(uuid "a6e4207f-5900-4ddc-aa90-f8f538e589a3")
+		)
+		(pin "26"
+			(uuid "32b36955-2ff2-4e85-b160-aafc35919083")
+		)
+		(pin "39"
+			(uuid "2e78a2a2-736d-4908-b86b-fe8b81e88e39")
+		)
+		(pin "38"
+			(uuid "805bf5de-2a60-4993-bc28-4d89bf5a8147")
+		)
+		(pin "42"
+			(uuid "6e6dff34-d66f-41b4-a14a-45e6d1880671")
+		)
+		(pin "40"
+			(uuid "e2d4416d-50c2-43b8-9c24-fceb38b03a2d")
+		)
+		(pin "33"
+			(uuid "681532d2-fdc4-4e08-a327-84ac00ce6256")
+		)
+		(pin "8"
+			(uuid "40531951-fb3f-4fe3-83b0-bd6ca9f7413c")
+		)
+		(pin "32"
+			(uuid "97a5f9d3-61f6-4329-9d80-3c38563e49f3")
+		)
+		(pin "9"
+			(uuid "d9b1dd4f-824d-4fbe-974e-2fcd927f9b81")
+		)
+		(pin "11"
+			(uuid "28d69036-bcb0-453d-b6b8-f50a31200e35")
+		)
+		(pin "30"
+			(uuid "1e7499f5-19d0-4925-8d3f-2cc232446136")
+		)
+		(pin "47"
+			(uuid "2c17c9b8-56d5-4094-8c9f-35f5f1a94376")
+		)
+		(pin "29"
+			(uuid "3b78417c-668a-429f-a56d-effa57c569b9")
+		)
+		(pin "4"
+			(uuid "064f6a5f-377d-48ad-ac9b-f6cea465ec28")
+		)
+		(pin "18"
+			(uuid "01a8a6fd-fc3a-4d50-860a-2d22de034f16")
+		)
+		(pin "2"
+			(uuid "9da33244-e6a9-4ee0-85fa-02fdf09030f9")
+		)
+		(pin "22"
+			(uuid "8d9583ac-0de9-473b-aff1-41fc9e205888")
+		)
+		(pin "46"
+			(uuid "52cdc1f4-afd0-4774-a6ae-b90d91f4fbc8")
+		)
+		(pin "7"
+			(uuid "5a667f71-0257-4d3f-85ca-6a33516f2a18")
+		)
+		(pin "1"
+			(uuid "9b21fa0f-1b62-4558-9a44-c1bf541a44f3")
+		)
+		(pin "45"
+			(uuid "9f197d6e-0fe6-438d-b496-6b94597fa641")
+		)
+		(pin "16"
+			(uuid "bfba0192-b2a0-4a98-a215-15ccf4265f40")
+		)
+		(pin "3"
+			(uuid "283d7c18-e37d-4dfe-896e-44e1458033b2")
+		)
+		(pin "17"
+			(uuid "9f121f07-e0b9-4358-ab6f-3cc417676de9")
+		)
+		(pin "20"
+			(uuid "6fa9eb41-86c1-4246-8f06-a54957c90c7b")
+		)
+		(pin "14"
+			(uuid "8b358b45-9e3d-4ddb-a22b-ea4f1ede6c14")
+		)
+		(pin "15"
+			(uuid "8f66861a-f249-4ed1-998f-7525fe7f3108")
+		)
+		(pin "44"
+			(uuid "1d64f203-f19a-4f7f-958f-7196c9021aa7")
+		)
+		(pin "48"
+			(uuid "404115f7-036b-4bb7-8077-75258be0f9f6")
+		)
+		(pin "21"
+			(uuid "80a9f5b6-abb4-4001-9f7d-4a09a496cb0a")
+		)
+		(pin "13"
+			(uuid "2117cf9d-347f-4047-82d7-68958531ac74")
+		)
+		(pin "19"
+			(uuid "a6ae21b8-18c6-4664-b2db-3f4b286f9197")
+		)
+		(pin "24"
+			(uuid "73730c4e-c5b3-4165-8886-87fdb8604264")
+		)
+		(pin "5"
+			(uuid "d37823e8-c88d-42a3-b19a-8eb8a4cd35a2")
+		)
+		(pin "49"
+			(uuid "5a1b8e48-f8df-48c6-82d3-76e2ecb5670c")
+		)
+		(instances
+			(project ""
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/d37c9ee8-d2c0-48b1-88d6-ff5c56ddd37f"
+					(reference "U19")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_WUT:0V")
+		(at 186.69 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b166acdb-842c-4f39-9403-55ec010ff5d8")
+		(property "Reference" "#PWR079"
+			(at 186.69 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "0V"
+			(at 186.69 78.74 0)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 186.69 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 186.69 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 186.69 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8d38506-1c24-4591-8a1a-3e935f84bc74")
+		)
+		(instances
+			(project ""
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/d37c9ee8-d2c0-48b1-88d6-ff5c56ddd37f"
+					(reference "#PWR079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FPGA_Lattice:ICE40UP5K-SG48ITR")
+		(at 54.61 63.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "da3dceec-25e2-4214-b119-4d6b197f7490")
+		(property "Reference" "U19"
+			(at 63.5 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ICE40UP5K-SG48ITR"
+			(at 63.5 66.0399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+			(at 54.61 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.latticesemi.com/Products/FPGAandCPLD/iCE40Ultra"
+			(at 44.45 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "iCE40 UltraPlus FPGA, 5280 LUTs, 1.2V, 48-pin QFN"
+			(at 54.61 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "06697373-27c3-4dcd-b8b3-4eda3e447dc0")
+		)
+		(pin "10"
+			(uuid "87307336-c41c-484b-9783-b2dae68f8dda")
+		)
+		(pin "12"
+			(uuid "8b184add-6584-481d-ba96-7c7dc63afb24")
+		)
+		(pin "37"
+			(uuid "8d523bda-2012-4fad-bfef-9e24dfa4f1b1")
+		)
+		(pin "35"
+			(uuid "cd603bed-ae61-43f2-bb0c-ba0c99a098e5")
+		)
+		(pin "41"
+			(uuid "0205b86e-9338-4bfc-9227-a10422a6da6f")
+		)
+		(pin "27"
+			(uuid "c030086e-8710-4586-bec0-b249820a2192")
+		)
+		(pin "31"
+			(uuid "dc80f322-1ab8-430f-9d88-ad11fd7bcd37")
+		)
+		(pin "34"
+			(uuid "669e43a1-9c67-4645-9c39-76152221d6f1")
+		)
+		(pin "23"
+			(uuid "b76abc2b-a4c3-4b44-bd2a-abd10fcd9cb1")
+		)
+		(pin "36"
+			(uuid "2c04c43c-049f-4b71-a5fc-c23e6f6c7774")
+		)
+		(pin "25"
+			(uuid "e207bdf2-41dd-4fd4-9b28-c91aeaf3a7a6")
+		)
+		(pin "43"
+			(uuid "f1c90580-a796-4802-b2aa-5cbe6624fb2e")
+		)
+		(pin "28"
+			(uuid "a6e4207f-5900-4ddc-aa90-f8f538e589a4")
+		)
+		(pin "26"
+			(uuid "32b36955-2ff2-4e85-b160-aafc35919084")
+		)
+		(pin "39"
+			(uuid "2e78a2a2-736d-4908-b86b-fe8b81e88e3a")
+		)
+		(pin "38"
+			(uuid "805bf5de-2a60-4993-bc28-4d89bf5a8148")
+		)
+		(pin "42"
+			(uuid "6e6dff34-d66f-41b4-a14a-45e6d1880672")
+		)
+		(pin "40"
+			(uuid "e2d4416d-50c2-43b8-9c24-fceb38b03a2e")
+		)
+		(pin "33"
+			(uuid "681532d2-fdc4-4e08-a327-84ac00ce6257")
+		)
+		(pin "8"
+			(uuid "40531951-fb3f-4fe3-83b0-bd6ca9f7413d")
+		)
+		(pin "32"
+			(uuid "97a5f9d3-61f6-4329-9d80-3c38563e49f4")
+		)
+		(pin "9"
+			(uuid "d9b1dd4f-824d-4fbe-974e-2fcd927f9b82")
+		)
+		(pin "11"
+			(uuid "28d69036-bcb0-453d-b6b8-f50a31200e36")
+		)
+		(pin "30"
+			(uuid "1e7499f5-19d0-4925-8d3f-2cc232446137")
+		)
+		(pin "47"
+			(uuid "2c17c9b8-56d5-4094-8c9f-35f5f1a94377")
+		)
+		(pin "29"
+			(uuid "3b78417c-668a-429f-a56d-effa57c569ba")
+		)
+		(pin "4"
+			(uuid "064f6a5f-377d-48ad-ac9b-f6cea465ec29")
+		)
+		(pin "18"
+			(uuid "01a8a6fd-fc3a-4d50-860a-2d22de034f17")
+		)
+		(pin "2"
+			(uuid "9da33244-e6a9-4ee0-85fa-02fdf09030fa")
+		)
+		(pin "22"
+			(uuid "8d9583ac-0de9-473b-aff1-41fc9e205889")
+		)
+		(pin "46"
+			(uuid "52cdc1f4-afd0-4774-a6ae-b90d91f4fbc9")
+		)
+		(pin "7"
+			(uuid "5a667f71-0257-4d3f-85ca-6a33516f2a19")
+		)
+		(pin "1"
+			(uuid "9b21fa0f-1b62-4558-9a44-c1bf541a44f4")
+		)
+		(pin "45"
+			(uuid "9f197d6e-0fe6-438d-b496-6b94597fa642")
+		)
+		(pin "16"
+			(uuid "bfba0192-b2a0-4a98-a215-15ccf4265f41")
+		)
+		(pin "3"
+			(uuid "283d7c18-e37d-4dfe-896e-44e1458033b3")
+		)
+		(pin "17"
+			(uuid "9f121f07-e0b9-4358-ab6f-3cc417676dea")
+		)
+		(pin "20"
+			(uuid "6fa9eb41-86c1-4246-8f06-a54957c90c7c")
+		)
+		(pin "14"
+			(uuid "8b358b45-9e3d-4ddb-a22b-ea4f1ede6c15")
+		)
+		(pin "15"
+			(uuid "8f66861a-f249-4ed1-998f-7525fe7f3109")
+		)
+		(pin "44"
+			(uuid "1d64f203-f19a-4f7f-958f-7196c9021aa8")
+		)
+		(pin "48"
+			(uuid "404115f7-036b-4bb7-8077-75258be0f9f7")
+		)
+		(pin "21"
+			(uuid "80a9f5b6-abb4-4001-9f7d-4a09a496cb0b")
+		)
+		(pin "13"
+			(uuid "2117cf9d-347f-4047-82d7-68958531ac75")
+		)
+		(pin "19"
+			(uuid "a6ae21b8-18c6-4664-b2db-3f4b286f9198")
+		)
+		(pin "24"
+			(uuid "73730c4e-c5b3-4165-8886-87fdb8604265")
+		)
+		(pin "5"
+			(uuid "d37823e8-c88d-42a3-b19a-8eb8a4cd35a3")
+		)
+		(pin "49"
+			(uuid "5a1b8e48-f8df-48c6-82d3-76e2ecb5670d")
+		)
+		(instances
+			(project ""
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/d37c9ee8-d2c0-48b1-88d6-ff5c56ddd37f"
+					(reference "U19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FPGA_Lattice:ICE40UP5K-SG48ITR")
+		(at 143.51 64.77 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e0533c67-e399-4944-add7-eb1de226eaf4")
+		(property "Reference" "U19"
+			(at 152.4 63.4999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ICE40UP5K-SG48ITR"
+			(at 152.4 66.0399 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm"
+			(at 143.51 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.latticesemi.com/Products/FPGAandCPLD/iCE40Ultra"
+			(at 133.35 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "iCE40 UltraPlus FPGA, 5280 LUTs, 1.2V, 48-pin QFN"
+			(at 143.51 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "06697373-27c3-4dcd-b8b3-4eda3e447dc1")
+		)
+		(pin "10"
+			(uuid "87307336-c41c-484b-9783-b2dae68f8ddb")
+		)
+		(pin "12"
+			(uuid "8b184add-6584-481d-ba96-7c7dc63afb25")
+		)
+		(pin "37"
+			(uuid "8d523bda-2012-4fad-bfef-9e24dfa4f1b2")
+		)
+		(pin "35"
+			(uuid "cd603bed-ae61-43f2-bb0c-ba0c99a098e6")
+		)
+		(pin "41"
+			(uuid "0205b86e-9338-4bfc-9227-a10422a6da70")
+		)
+		(pin "27"
+			(uuid "c030086e-8710-4586-bec0-b249820a2193")
+		)
+		(pin "31"
+			(uuid "dc80f322-1ab8-430f-9d88-ad11fd7bcd38")
+		)
+		(pin "34"
+			(uuid "669e43a1-9c67-4645-9c39-76152221d6f2")
+		)
+		(pin "23"
+			(uuid "b76abc2b-a4c3-4b44-bd2a-abd10fcd9cb2")
+		)
+		(pin "36"
+			(uuid "2c04c43c-049f-4b71-a5fc-c23e6f6c7775")
+		)
+		(pin "25"
+			(uuid "e207bdf2-41dd-4fd4-9b28-c91aeaf3a7a7")
+		)
+		(pin "43"
+			(uuid "f1c90580-a796-4802-b2aa-5cbe6624fb2f")
+		)
+		(pin "28"
+			(uuid "a6e4207f-5900-4ddc-aa90-f8f538e589a5")
+		)
+		(pin "26"
+			(uuid "32b36955-2ff2-4e85-b160-aafc35919085")
+		)
+		(pin "39"
+			(uuid "2e78a2a2-736d-4908-b86b-fe8b81e88e3b")
+		)
+		(pin "38"
+			(uuid "805bf5de-2a60-4993-bc28-4d89bf5a8149")
+		)
+		(pin "42"
+			(uuid "6e6dff34-d66f-41b4-a14a-45e6d1880673")
+		)
+		(pin "40"
+			(uuid "e2d4416d-50c2-43b8-9c24-fceb38b03a2f")
+		)
+		(pin "33"
+			(uuid "681532d2-fdc4-4e08-a327-84ac00ce6258")
+		)
+		(pin "8"
+			(uuid "40531951-fb3f-4fe3-83b0-bd6ca9f7413e")
+		)
+		(pin "32"
+			(uuid "97a5f9d3-61f6-4329-9d80-3c38563e49f5")
+		)
+		(pin "9"
+			(uuid "d9b1dd4f-824d-4fbe-974e-2fcd927f9b83")
+		)
+		(pin "11"
+			(uuid "28d69036-bcb0-453d-b6b8-f50a31200e37")
+		)
+		(pin "30"
+			(uuid "1e7499f5-19d0-4925-8d3f-2cc232446138")
+		)
+		(pin "47"
+			(uuid "2c17c9b8-56d5-4094-8c9f-35f5f1a94378")
+		)
+		(pin "29"
+			(uuid "3b78417c-668a-429f-a56d-effa57c569bb")
+		)
+		(pin "4"
+			(uuid "064f6a5f-377d-48ad-ac9b-f6cea465ec2a")
+		)
+		(pin "18"
+			(uuid "01a8a6fd-fc3a-4d50-860a-2d22de034f18")
+		)
+		(pin "2"
+			(uuid "9da33244-e6a9-4ee0-85fa-02fdf09030fb")
+		)
+		(pin "22"
+			(uuid "8d9583ac-0de9-473b-aff1-41fc9e20588a")
+		)
+		(pin "46"
+			(uuid "52cdc1f4-afd0-4774-a6ae-b90d91f4fbca")
+		)
+		(pin "7"
+			(uuid "5a667f71-0257-4d3f-85ca-6a33516f2a1a")
+		)
+		(pin "1"
+			(uuid "9b21fa0f-1b62-4558-9a44-c1bf541a44f5")
+		)
+		(pin "45"
+			(uuid "9f197d6e-0fe6-438d-b496-6b94597fa643")
+		)
+		(pin "16"
+			(uuid "bfba0192-b2a0-4a98-a215-15ccf4265f42")
+		)
+		(pin "3"
+			(uuid "283d7c18-e37d-4dfe-896e-44e1458033b4")
+		)
+		(pin "17"
+			(uuid "9f121f07-e0b9-4358-ab6f-3cc417676deb")
+		)
+		(pin "20"
+			(uuid "6fa9eb41-86c1-4246-8f06-a54957c90c7d")
+		)
+		(pin "14"
+			(uuid "8b358b45-9e3d-4ddb-a22b-ea4f1ede6c16")
+		)
+		(pin "15"
+			(uuid "8f66861a-f249-4ed1-998f-7525fe7f310a")
+		)
+		(pin "44"
+			(uuid "1d64f203-f19a-4f7f-958f-7196c9021aa9")
+		)
+		(pin "48"
+			(uuid "404115f7-036b-4bb7-8077-75258be0f9f8")
+		)
+		(pin "21"
+			(uuid "80a9f5b6-abb4-4001-9f7d-4a09a496cb0c")
+		)
+		(pin "13"
+			(uuid "2117cf9d-347f-4047-82d7-68958531ac76")
+		)
+		(pin "19"
+			(uuid "a6ae21b8-18c6-4664-b2db-3f4b286f9199")
+		)
+		(pin "24"
+			(uuid "73730c4e-c5b3-4165-8886-87fdb8604266")
+		)
+		(pin "5"
+			(uuid "d37823e8-c88d-42a3-b19a-8eb8a4cd35a4")
+		)
+		(pin "49"
+			(uuid "5a1b8e48-f8df-48c6-82d3-76e2ecb5670e")
+		)
+		(instances
+			(project ""
+				(path "/4e8ad495-c326-4092-a7fe-fef960561b6c/d37c9ee8-d2c0-48b1-88d6-ff5c56ddd37f"
+					(reference "U19")
+					(unit 3)
+				)
+			)
+		)
+	)
+)
